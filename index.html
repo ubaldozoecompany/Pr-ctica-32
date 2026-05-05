@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <title>PRACTICA 21</title>
+    <script src="js/functions.js" defer></script>
+</head>
+<body>
+    <header>
+
+            <img src="img/icons/more_10073563.png" id="open" alt="Menu de opciones" aria-haspopup="dialog" >
+                <nav class="nav" id="nav1">
+                    <img src="img/icons/close.png" id="closed" alt="Cerrar Menu" >
+
+                    <ul class="nav-list">
+                        <li role="presentation">
+                            <a  role="menuitem" aria-label="Ir al lo nuevo" href="index.html">Lo Nuevo</a></li>
+                        </li role="presentation">
+                        <li>
+                            <a role="menuitem" aria-label="Ir al Refacciones" href="index.html">Refacciones</a></li>
+                        </li role="presentation">
+                        <li>
+                            <a role="menuitem" aria-label="Ir a videos" href="index.html">Videos</a></li>
+                        </li role="presentation">
+                        <li>
+                            <a role="menuitem" aria-label="Ir al Ayuda" href="index.html">Ayuda</a></li>
+                        </li >
+                        <li role="presentation">
+                            <a href="index.html"><button aria-label="Iniciar seccion" class="loggin">iniciar sesion</button></a>
+                        </li>  
+                    </ul>
+            </nav>
+   
+            <h1>Tienda de Drones</h1>
+
+            <div class="container-icon">
+                <div class="container-cart-icon">
+
+                        <img src="img/icons/carrito-de-compras.png" class="icon-cart" alt="carrito de compras" >
+
+                    <div class="count-products">
+                        <span id="contador-productos" aria-label="contador de productos">0</span>
+                    </div>
+                </div>
+                <div class="container-cart-products hidden-cart">
+                    <div class="header-carrito hidden" >
+                        <h2>Tu Carrito</h2>
+                    </div>
+                    <div class="row-product hidden">
+                        <div class="cart-product">
+                            <div class="info-cart-product">
+        
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cart-total hidden">
+                        <h2  aria-label="Total a pagar">Total:</h2>
+                        <span class="total-pagar">$2000.00</span>
+                    </div>
+                    <div class="button-pagar hidden" >
+                        <button aria-label="Pagar carrito" class="btn-pagar">Pagar </button>
+                    </div>
+                    <p class="cart-empty" aria-label="El carrito esta vacio">El carrito está vacío</p>
+                </div>
+            </div>
+
+    </header>
+    <main>
+        <div class="offers">
+            <h2>OFERTAS!!!!!!!</h2>
+              <figure
+                    <img src="img/products/9.jpg" class="producto" alt="Imagen de drone" >
+            </figure>
+            <p>DRONE mini SE</p>
+            <h6>Antes <s>$18000.00 </s></h6>
+            <h4>Hora $10000.00</h4>
+        </div>  
+        <div class="container-items">
+            <div class="item">
+                <figure>
+                    <img src="img/products/3.jpeg" class="imgProducto" alt="Imagen de drone">
+                </figure>
+                <div class="info-product">
+                    <h2>DRONE S1</h2>
+                    <p class="price">$10000.00 </p>
+                   <button aria-label="AddToCard" class="btn-add-cart" aria-label="Agreagar a carrito"> Añadir al carrito</button>
+                </div>
+            </div>
+            <div class="item">
+                <figure>
+                    <img src="img/products/8.jpeg" class="imgProducto" alt="Imagen de drone">
+                </figure>
+                <div class="info-product">
+                    <h2 class="carrito-item-titulo">DRONE S2</h2>
+                    <p class="price">$11000.00 </p>
+                    <button aria-label="AddToCard" class="btn-add-cart" aria-label="Agreagar a carrito">Añadir al carrito</button>
+                </div>
+            </div>
+            <div class="item">
+                <figure>
+                    <img src="img/products/3.jpeg" class="imgProducto" alt="Imagen de drone">
+                </figure>
+                <div class="info-product">
+                    <h2>DRONE S3</h2>
+                    <p class="price">$12000.00 </p>
+                    <button aria-label="AddToCard" class="btn-add-cart" aria-label="Agreagar a carrito">Añadir al carrito</button>
+                </div>
+            </div>
+            <div class="item">
+                <figure>
+                    <img src="img/products/8.jpeg" class="imgProducto" alt="Imagen de drone">
+                </figure>
+                <div class="info-product">
+                    <h2>DRONE S4</h2>
+                    <p class="price">$13000.00 </p>
+                    <button aria-label="AddToCard" class="btn-add-cart" aria-label="Agreagar a carrito">Añadir al carrito</button>
+                </div>
+            </div>
+            <div class="item">
+                <figure>
+                    <img src="img/products/6.jpg" class="imgProducto" alt="Imagen de drone">
+                </figure>
+                <div class="info-product">
+                    <h2>DRONE S5</h2>
+                    <p class="price">$14000.00 </p>
+                    <button aria-label="AddToCard" class="btn-add-cart" aria-label="Agreagar a carrito">Añadir al carrito</button>
+                </div>
+            </div>
+            <div class="item">
+                <figure>
+                    <img src="img/products/7.png" class="imgProducto" alt="Imagen de drone">
+                </figure>
+                <div class="info-product">
+                    <h2>DRONE S6</h2>
+                    <p class="price">$15000.00 </p>
+                    <button aria-label="AddToCard" class="btn-add-cart" aria-label="Agreagar a carrito">Añadir al carrito</button>
+                </div>
+            </div>
+            <div class="item">
+                <figure>
+                    <img src="img/products/6.jpg" class="imgProducto" alt="Imagen de drone">
+                </figure>
+                <div class="info-product">
+                    <h2>DRONE S7</h2>
+                    <p class="price">$16000.00 </p>
+                    <button aria-label="AddToCard" class="btn-add-cart" aria-label="Agreagar a carrito">Añadir al carrito</button>
+                </div>
+            </div>
+            <div class="item">
+                <figure>
+                    <img src="img/products/7.png" class="imgProducto" alt="Imagen de drone">
+                </figure>
+                <div class="info-product">
+                    <h2>DRONE S8</h2>
+                    <p class="price">$17000.00 </p>
+                    <button aria-label="AddToCard" class="btn-add-cart" aria-label="Agreagar a carrito">Añadir al carrito</button>
+                </div>
+            </div>
+            <div class="item">
+                <figure>
+                    <img src="img/products/8.jpeg" class="imgProducto" alt="Imagen de drone">
+                </figure>
+                <div class="info-product">
+                    <h2>DRONE S9</h2>
+                    <p class="price">$18000.00 </p>
+                    <button aria-label="Agregar a carrito" class="btn-add-cart" aria-label="Agreagar a carrito">Añadir al carrito</button>
+                </div>
+            </div>
+            <div class="item">
+                <figure>
+                    <img src="img/products/9.jpg" class="imgProducto" alt="Imagen de drone">
+                </figure>
+                <div class="info-product">
+                    <h2>DRONE S10</h2>
+                    <p class="price">$19000.00</p>
+                    <button aria-label="AddToCard" class="btn-add-cart" aria-label="Agreagar a carrito">Añadir al carrito</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section id="contactSection">
+        <h2>Contacto</h2>
+        <form>
+            <div>
+                <label for="Nombre">Nombre completo</label>
+                <input type="text" name="name" id="Nombre" aria-label=" ingresa tu nombre completo" required>
+            </div>
+
+            <div>
+                <label for="Email">Email</label>
+                <input type="email" name="mail" id="Email" aria-label=" ingresa tu correo electronico" required>
+            </div>
+        
+            <div>
+                <label for="Mensage">Mensaje</label>
+                <textarea name="Mensage" aria-label=" ingresa tu mensaje" id="Mensage" required></textarea>
+            </div>
+
+            <button type="submit" aria-label="Enviar informacion de contacto">Enviar</button>
+            
+        </form>
+    </section>
+
+
+    <footer>
+        <p>Drones para cada necesidad.</p>
+        <p> UBALDOZOECOMPANY&reg;</p>
+    </footer>
+    <script src="js/functions.js"></script>
+</body>
+</html>
